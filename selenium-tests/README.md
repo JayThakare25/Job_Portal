@@ -18,16 +18,19 @@ Since Eclipse is your preferred IDE, follow these steps to import and run the te
    - Click `Finish`. Eclipse will now download the dependencies (Selenium, JUnit, WebDriverManager) defined in the `pom.xml`.
 
 2. **Run the Tests:**
-   - In the "Package Explorer" on the left, navigate to `src/test/java` > `com.jobportal.tests` > `JobPortalAppTest.java`.
-   - **Right-click** on the `JobPortalAppTest.java` file.
+   - In the "Package Explorer" on the left, navigate to `src/test/java` > `com.jobportal.tests`.
+   - You will see two tests:
+     - `JobPortalAppTest.java`: Verifies basic navigation and UI.
+     - `RegisterAndPostJobTest.java`: Verifies a full flow (Registration -> Login -> Post Job).
+   - **Right-click** on either file.
    - Select `Run As` > `JUnit Test`.
 
 3. **View Results:**
-   - A Chrome browser window will automatically open and execute the automated scenarios (testing the Home page and navigating to the Login page).
+   - A Chrome browser window will automatically open and execute the automated scenarios.
    - The results will appear in the JUnit view tab inside Eclipse. Green indicates all tests passed!
 
 ## How to Run Tests via Command Line (Alternative)
-If you have Maven installed in your terminal/command prompt, simply navigate to the `selenium-tests` directory and run:
+If you have Maven installed in your terminal/command prompt, simply navigate to this `selenium-tests` directory and run:
 
 ```bash
 mvn test
